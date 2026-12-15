@@ -1,6 +1,6 @@
 # Chorus — Privacy Policy
 
-**Last updated: 15 November 2026**
+**Last updated: 15 December 2026**
 
 Chorus – All AI, One Place (`com.aihub.app`) is provided by AIHUB. Chorus is a bring-your-own-key AI client and local workspace. This policy explains data stored by the app, information sent when you use connected services, and your controls. Contact: **getaihubapp@gmail.com**.
 
@@ -15,11 +15,13 @@ Google Play's term “collected” includes information sent off your device dir
 
 ## 1. Your local workspace
 
-Chorus stores saved conversations and attachments, imported document text, projects, notes, prompts, assistants, selected memories, Lens cards, Mini Tools, Council results, decision records, Radar watches, settings, and usage records in the app's storage on your device. These records are not synced to an AIHUB workspace server. Different signed-in accounts have separate local records. Signing in on a new device does not transfer your connections or workspace.
+Chorus stores saved conversations and attachments, imported document text, projects, notes, prompts, assistants, selected memories, Lens cards, Mini Tools, Council results, saved comparisons, research tasks and excerpts, recipes, decision records, Radar watches, reminders, briefing preferences, settings, and usage records in the app's storage on your device. These records are not synced to an AIHUB workspace server. Different signed-in accounts have separate local records. Signing in on a new device does not transfer your connections or workspace.
 
 Provider and search API keys are encrypted at rest using AES-GCM and a non-extractable key held in the app's device storage. Chorus decrypts a key when authenticating a request to its configured service. This protects stored keys; it does not make a compromised device safe or prevent the app from using a key.
 
 Android automatic cloud backup and device-to-device transfer of app data are disabled. Uninstalling the app removes its local storage. Keep a manual export if you need a recoverable copy.
+
+Personal Rankings and Personalise Auto can use your model picks, response times and request outcomes on this device. This ranking data does not include the text of your prompts. You can disable learning and clear the rankings. Private chats do not train Personalise Auto.
 
 ## 2. Account sign-in
 
@@ -31,7 +33,7 @@ See [Firebase's privacy information](https://firebase.google.com/support/privacy
 
 When you send an AI request, Chorus sends the content needed for that task directly to your selected provider or configured gateway. This can include prompts, conversation context, images, document text, instructions, selected memories, source material and workspace records you choose to process. Council sends a question to two selected members and their answers to the reviewer. Remember Why's optional AI action sends the records within the displayed scope to the model you select.
 
-Optional web search sends the query to your configured search service; selected results may be included in the AI context. Connection tests and model discovery contact the configured endpoint. Providers and gateways receive network information such as your IP address as part of a request. Their retention, training, billing and deletion practices are governed by their own policies and your agreement with them. A custom gateway may route your content to further providers. Check whom you connect and avoid sending information you do not want that service to process.
+Optional web search sends your query to your configured search service. Research tasks send the queries you approve. Search excerpts may be provided to your selected model. Selected document passages, search excerpts and earlier results may be sent to the models you choose for each stage. Second Opinion and model comparison send your question and any included context to the provider for each selected model. In a blind comparison, hiding model names changes what you see during voting. Each request still reaches the model's provider. Connection tests and model discovery contact the configured endpoint. Providers and gateways receive network information such as your IP address as part of a request. Their retention, training, billing and deletion practices are governed by their own policies and your agreement with them. A custom gateway may route your content to further providers. Check whom you connect and avoid sending information you do not want that service to process.
 
 Provider presets use HTTPS. Chorus also permits a user-configured HTTP endpoint for local or network servers. HTTP traffic, including content and credentials for that connection, is not encrypted in transit. Use HTTPS for remote connections.
 
@@ -49,7 +51,7 @@ Camera and photo/file access support the items you explicitly capture or select.
 
 Personal Radar requests public HTTPS pages you choose and stores local text snapshots and change excerpts. Android can repeat these requests in the background while a watch is enabled, subject to system conditions. The source website receives the request and ordinary network information. Radar does not send your AI keys to the watched website. Pause or remove watches to stop their checks; signing out suspends this account's Android checks.
 
-Notifications are optional and show a generic prompt to review source changes. The home-screen widget uses local appearance settings and opens chat or voice; it does not itself send a conversation to an AI provider.
+Reminders and daily briefings are scheduled on the device. Notifications can remind you to open Chorus without including your reminder title or research topic. A research reminder opens a draft and waits for you to start it. The home-screen widget opens chat, voice or the Personal Assistant. It does not itself send a conversation to an AI provider.
 
 ## 6. Private chats and retained records
 
@@ -64,7 +66,7 @@ In versions offering **Report AI Content**, you can send selected AI content and
 Reports are stored for developer review, abuse prevention and response to the reported safety issue. Project administrators can review them; other Chorus users cannot read your reports. A success receipt appears only after the receiving server confirms delivery. Reports are not an emergency response service. Submitted reports are retained until your account is deleted or the developer removes them when they are no longer needed for safety review. Account deletion in versions with reporting removes reports before deleting the authentication account and local workspace. If you use an older app version or email us to request deletion, we remove reports associated with the verified account as part of that request.
 
 
-Exports and backups are files you control. Backups exclude provider/search API keys but contain readable, unencrypted workspace text. They are not a complete archive of all binary attachments. Anyone you share an exported file with may be able to read it. Calendar, CSV, tool and Council exports may likewise contain your content. Review files before sharing them and store them securely.
+Exports and backups are files you control. Backups exclude provider/search API keys but contain readable, unencrypted workspace text. They are not a complete archive of all binary attachments. Anyone you share an exported file with may be able to read it. Calendar, CSV, tool, Council, research and Studio exports may contain your content. A recipe export contains its name, template and steps. Review the name before sharing. Review files before sharing them and store them securely.
 
 Support or bug-report messages are sent only when you choose to send them using your email app or another external service. A prefilled report may contain app/platform information and recent provider/model error details. Review it before sending. If you contact AIHUB, we process the information you send to answer your request, troubleshoot or handle account deletion; do not send passwords or API keys. We keep support correspondence only as needed for those purposes and any applicable obligations.
 
